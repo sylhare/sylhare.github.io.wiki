@@ -18,9 +18,11 @@ Do that to create button:
 
 Create a code snipper (`lang` can be also javascript or else):
 
-`<!-- begin snippet: js hide: false console: true babel: false -->`
-`<!-- language: lang-html -->`
+```
+<!-- begin snippet: js hide: false console: true babel: false -->
+<!-- language: lang-html -->
 
-`//Enter code here`
+//Enter code here
 
-`<!-- end snippet -->`
+<!-- end snippet -->
+```
