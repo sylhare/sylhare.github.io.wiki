@@ -31,6 +31,7 @@ Create a code snipper (`lang` can be also javascript or else):
 
 Mutliple line on table
 with `<br>`:
+
 | Format   | Tag example |
 | -------- | ----------- |
 | Headings | =heading1=<br>==heading2==<br>===heading3=== |
