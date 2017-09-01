@@ -54,7 +54,7 @@ with pure html:
   </tbody>
 </table>
 
-with [Pandoc](https://stackoverflow.com/questions/19950648/how-to-write-lists-inside-a-markdown-table):
+with [Pandoc](https://stackoverflow.com/questions/19950648/how-to-write-lists-inside-a-markdown-table): NOT WORKING
 
     +---------------+---------------+--------------------+
     | Fruit         | Price         | Advantages         |
@@ -66,7 +66,7 @@ with [Pandoc](https://stackoverflow.com/questions/19950648/how-to-write-lists-in
     |               |               | - tasty            |
     +---------------+---------------+--------------------+
 
-with [multiline table](https://stackoverflow.com/questions/19950648/how-to-write-lists-inside-a-markdown-table):
+with [multiline table](https://stackoverflow.com/questions/19950648/how-to-write-lists-inside-a-markdown-table): NOT WORKING
 
     -------------------------------------------------------------
      Centered   Default           Right Left
