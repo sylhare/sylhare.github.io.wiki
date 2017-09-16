@@ -12,6 +12,9 @@ How to set up your github page:
 1. https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/
 1. https://jekyllrb.com/docs/github-pages/
 
+Make it look good
+- http://jekyllthemes.org/
+
 ### Git hub command line
 
 Squash commit with git
