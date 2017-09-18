@@ -15,6 +15,13 @@ How to set up your github page:
 Make it look good
 - http://jekyllthemes.org/
 
+Writing posts:
+- https://jekyllrb.com/docs/frontmatter/
+- https://github.com/shopify/liquid/wiki/liquid-for-designers
+- https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+- http://prose.io/
+
+
 ### Git hub command line
 
 Squash commit with git
@@ -26,6 +33,9 @@ Help with git commands
 * https://help.github.com/articles/importing-a-git-repository-using-the-command-line/
 * http://stackoverflow.com/questions/12254076/how-do-i-edit-my-global-git-config
 * http://stackoverflow.com/questions/2114111/where-does-git-config-global-get-written-to
+
+Atlassian git help:
+https://www.atlassian.com/git/tutorials
 
 ### StackOverFlow
 Do that to create button:
