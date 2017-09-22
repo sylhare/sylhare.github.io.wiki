@@ -22,6 +22,10 @@ Writing posts:
 - http://prose.io/
 
 
+### Change github style
+
+You can change the look of github this [github-dark](https://github.com/StylishThemes/GitHub-Dark) add-on on your browser!
+
 ### Git hub command line
 
 Squash commit with git
