@@ -14,6 +14,8 @@ How to set up your github page:
 
 Make it look good
 - http://jekyllthemes.org/
+- https://github.com/jekyll/jekyll/wiki/themes
+- https://github.com/pages-themes
 
 Writing posts:
 - https://jekyllrb.com/docs/frontmatter/
