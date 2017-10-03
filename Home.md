@@ -23,6 +23,9 @@ Writing posts:
 - https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 - http://prose.io/
 
+Update it
+- https://learn.cloudcannon.com/jekyll/list-posts/
+
 
 ### Change github style
 
