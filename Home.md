@@ -27,6 +27,9 @@ Update it
 - https://learn.cloudcannon.com/jekyll/list-posts/
 - https://gist.github.com/smutnyleszek/9803727
 
+Search
+- https://github.com/CloudCannon/bakery-store-jekyll-template/tree/lunrjs
+
 
 ### Change github style
 
