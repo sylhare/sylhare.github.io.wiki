@@ -33,6 +33,11 @@ Search
 ### Feature
 - https://bibbase.org/
 - https://github.com/agentwho-net/agentwho-net.github.io
+- https://github.com/artemsheludko/flexible-jekyll
+- https://github.com/yonojoy/YAX-Coming-soon-Jekyll-Template
+- https://github.com/DigitalMindCH/gridster-jekyll-theme
+- https://github.com/jglovier/resume-template
+- https://github.com/camporez/Thinny
 
 ### Change github style
 
