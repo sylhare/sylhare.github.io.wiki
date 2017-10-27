@@ -6,7 +6,6 @@ Easy solution
 - [https://github.com/barryclark/jekyll-now](https://github.com/barryclark/jekyll-now)
 
 How to set up your github page:
-1. https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/
 1. https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/
 1. https://pages.github.com/
 1. https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/
@@ -27,10 +26,12 @@ Update it
 - https://learn.cloudcannon.com/jekyll/list-posts/
 - https://gist.github.com/smutnyleszek/9803727
 
+### Feature
+
+
 Search
 - https://github.com/CloudCannon/bakery-store-jekyll-template/tree/lunrjs
 
-### Feature
 - https://bibbase.org/
 - https://github.com/agentwho-net/agentwho-net.github.io
 - https://github.com/artemsheludko/flexible-jekyll
@@ -74,4 +75,7 @@ Create a code snipper (`lang` can be also javascript or else):
 <!-- end snippet -->
 ```
 
+### HTML cheat list
+
+http://frontendchecklist.com/
 
