@@ -28,10 +28,10 @@ Update it
 
 ### Feature
 
-
 Search
 - https://github.com/CloudCannon/bakery-store-jekyll-template/tree/lunrjs
 
+Features
 - https://bibbase.org/
 - https://github.com/agentwho-net/agentwho-net.github.io
 - https://github.com/artemsheludko/flexible-jekyll
@@ -39,6 +39,7 @@ Search
 - https://github.com/DigitalMindCH/gridster-jekyll-theme
 - https://github.com/jglovier/resume-template
 - https://github.com/camporez/Thinny
+- https://github.com/jekyller/TravelMap
 
 ### Change github style
 
