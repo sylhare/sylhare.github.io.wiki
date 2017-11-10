@@ -40,6 +40,7 @@ Features
 - https://github.com/jglovier/resume-template
 - https://github.com/camporez/Thinny
 - https://github.com/jekyller/TravelMap
+- https://github.com/jekyller/PanelCV
 
 ### Change github style
 
