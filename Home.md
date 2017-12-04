@@ -33,6 +33,7 @@ Search
 
 Features
 - https://bibbase.org/
+- https://github.com/myJekyll/jasper2
 - https://github.com/agentwho-net/agentwho-net.github.io
 - https://github.com/artemsheludko/flexible-jekyll
 - https://github.com/yonojoy/YAX-Coming-soon-Jekyll-Template
