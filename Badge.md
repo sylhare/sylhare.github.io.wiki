@@ -1,7 +1,4 @@
 # List of Badges, in Markdown
-A list of badges, with their Markdown code, that can be included in a `README.md` file for a GitHub or Bitbucket project.
-
-> The same file for [reStructuredText](http://docutils.sourceforge.net/rst.html) code is available here: [README.rst](README.rst).
 
 <details>
 <summary>Table of content</summary>
