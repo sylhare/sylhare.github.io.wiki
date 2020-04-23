@@ -45,6 +45,8 @@ Features
 
 ### Change github style
 
+Check your contributions: https://github-contributions.now.sh/
+
 You can change the look of github this [github-dark](https://github.com/StylishThemes/GitHub-Dark) add-on on your browser!
 
 ### Git hub command line
