@@ -25,6 +25,7 @@ Writing posts:
 Update it
 - https://learn.cloudcannon.com/jekyll/list-posts/
 - https://gist.github.com/smutnyleszek/9803727
+- http://jwarby.github.io/jekyll-pygments-themes/builder.html#
 
 ### Feature
 
