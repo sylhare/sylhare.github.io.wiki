@@ -83,7 +83,8 @@ Create a code snipper (`lang` can be also javascript or else):
 
 ### HTML cheat list
 
-http://frontendchecklist.com/
+- frontend check list: http://frontendchecklist.com/
+- color trends: https://color.adobe.com/trends
 
 ### Google Analytics
 
